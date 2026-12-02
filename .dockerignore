@@ -1,0 +1,9 @@
+.venv
+venv
+.idea
+results
+tools
+loadtest
+k8s
+__pycache__
+*.pyc
