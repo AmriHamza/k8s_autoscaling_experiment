@@ -1,0 +1,13 @@
+experiment,stage,throughput_rps,mean_response_ms,failures,avg_pods,avg_cpu_millicores
+"Fixed, 1 pod (no scaling)",Warm up (5 users),5.23,185.0,0,1.0,22.0
+"Fixed, 1 pod (no scaling)",Medium load (20 users),16.26,472.0,0,1.0,195.0
+"Fixed, 1 pod (no scaling)",High load (40 users),17.84,1468.0,0,1.0,250.0
+"Fixed, 1 pod (no scaling)",Cool down (10 users),11.96,98.0,0,1.0,184.0
+"HPA autoscaling, 1 to 6 pods",Warm up (5 users),6.17,59.0,0,1.0,22.0
+"HPA autoscaling, 1 to 6 pods",Medium load (20 users),22.66,125.0,0,2.61,240.0
+"HPA autoscaling, 1 to 6 pods",High load (40 users),48.72,64.0,0,5.44,545.0
+"HPA autoscaling, 1 to 6 pods",Cool down (10 users),12.35,67.0,1,5.15,284.0
+"Fixed, 6 pods (over provisioned)",Warm up (5 users),6.1,59.0,0,6.0,87.0
+"Fixed, 6 pods (over provisioned)",Medium load (20 users),24.21,67.0,0,6.0,240.0
+"Fixed, 6 pods (over provisioned)",High load (40 users),48.87,63.0,0,6.0,522.0
+"Fixed, 6 pods (over provisioned)",Cool down (10 users),12.43,67.0,0,6.0,303.0

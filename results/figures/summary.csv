@@ -1,0 +1,4 @@
+experiment,requests,failure_rate_%,avg_response_ms,median_ms,p95_ms,avg_throughput_rps,max_pods,pod_minutes
+"Fixed, 1 pod (no scaling)",9327,0.0,690.4,290,1700,14.12,1,10.9
+"HPA autoscaling, 1 to 6 pods",16196,0.01,80.0,63,210,24.5,6,45.3
+"Fixed, 6 pods (over provisioned)",16513,0.0,64.7,57,130,24.97,6,65.1
