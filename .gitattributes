@@ -1,1 +1,2 @@
 results/** linguist-generated
+*.html linguist-detectable=false
